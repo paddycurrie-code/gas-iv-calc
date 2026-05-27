@@ -1,0 +1,26 @@
+
+# Gas IV Calculator Web App
+
+Progressive Web App for calculating gas installation volume in m³.
+
+## Features
+- Add multiple pipe sections
+- Live installation volume calculation
+- Mobile responsive
+- Dark engineering-style UI
+- Installable on iPhone
+
+## Run Locally
+
+Install Node.js first.
+
+Then run:
+
+npm install
+npm run dev
+
+Open:
+http://localhost:3000
+
+## Deploy
+Deploy easily using Vercel or Netlify.
